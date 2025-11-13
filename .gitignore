@@ -1,0 +1,29 @@
+config.php
+
+# Sensitive files
+config.php
+.env
+*.key
+*.pem
+
+# Node dependencies (if using node)
+node_modules/
+
+# Logs
+*.log
+logs/
+error_log
+
+# Cache / temp
+tmp/
+temp/
+.cache/
+.DS_Store
+
+# Build
+dist/
+build/
+
+# Editor files
+.vscode/
+.idea/

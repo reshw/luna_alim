@@ -1,0 +1,16 @@
+# config.php 직접 접근 차단
+<Files "config.php">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+# PHP 에러 표시 끄기 (프로덕션)
+php_flag display_errors off
+php_flag display_startup_errors off
+
+# 업로드 제한 (필요시)
+php_value upload_max_filesize 10M
+php_value post_max_size 10M
+
+# 문자 인코딩
+AddDefaultCharset UTF-8
